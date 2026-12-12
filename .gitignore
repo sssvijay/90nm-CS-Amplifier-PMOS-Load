@@ -1,0 +1,10 @@
+# Simulator output and logs
+simulation/
+*.log
+*.cdslck
+*.raw
+psf/
+
+# Licensed PDK files: do not publish
+gpdk090*/
+*.scs
